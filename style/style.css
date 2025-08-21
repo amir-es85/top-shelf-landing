@@ -248,6 +248,109 @@ header {
     outline: none;
 }
 
+.tree {
+    padding: 85px 24px;
+}
+
+.tree h2 {
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 120%;
+    letter-spacing: -1.5px;
+    color: #1A1E26;
+    margin-bottom: 15px;
+}
+
+.tree span {
+    color: #F2BC1B;
+}
+
+.tree-p {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 150%;
+    color: #717378;
+    margin-bottom: 32px;
+}
+
+.parent-item-tree {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 25px;
+}
+.item-tree{
+    display: flex;
+    align-items: flex-start;
+    border-radius: 12px;
+    border: 1px solid #CECFD566;
+    flex-direction: column;
+    padding: 16px;
+    gap: 16px;
+}
+.item-tree h3{
+    font-size: 18px;
+    line-height: 150%;
+    font-weight: 500;
+    color: #1A1E26;
+}
+.item-tree p{
+    color: #717378;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 150%;
+}
+.item-tree-1{
+    display: flex;
+    align-items: flex-start;
+    border-radius: 12px;
+    border: 1px solid #CECFD566;
+    flex-direction: column;
+    padding: 16px;
+    gap: 16px;
+}
+.item-tree-1 h3{
+    font-size: 18px;
+    line-height: 150%;
+    font-weight: 500;
+    color: #1A1E26;
+}
+.item-tree-1 p{
+    color: #717378;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 150%;
+}
+.item-tree-1{
+    display: none;
+}
+.item-tree-2{
+    display: flex;
+    align-items: flex-start;
+    border-radius: 12px;
+    border: 1px solid #CECFD566;
+    flex-direction: column;
+    padding: 16px;
+    gap: 16px;
+
+}
+.item-tree-2 h3{
+    font-size: 18px;
+    line-height: 150%;
+    font-weight: 500;
+    color: #1A1E26;
+}
+.item-tree-2 p{
+    color: #717378;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 150%;
+}
+
+
+
+
 @media only screen and (min-width:572px) {
     .nav-item2-section2 {
         display: none;
@@ -372,16 +475,79 @@ header {
         font-size: 24px;
         letter-spacing: -0.5px;
     }
-    .item3{
+
+    .item3 {
         gap: 24px;
     }
-.item3-p2{
-    font-size: 16px;
-}
-.two button{
-    padding-left: 56px;
-    padding-right: 56px;
-    margin-top: 90px;
-    margin-bottom: 130px;
-}
+
+    .item3-p2 {
+        font-size: 16px;
+    }
+
+    .two button {
+        padding-left: 56px;
+        padding-right: 56px;
+        margin-top: 90px;
+        margin-bottom: 130px;
+    }
+    .tree{
+        padding-left: 140px;
+        padding-bottom: 110px;
+        padding-top: 60px;
+        padding-right: 70px;
+    }
+    .tree h2{
+        font-size: 64px;
+        line-height: 110.00000000000001%;
+        letter-spacing: -4px;
+        font-weight: 600;
+        margin-bottom: 24px;
+        width: 70%;
+    }
+    .tree-p{
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 150%;
+        width: 70%;
+        margin-bottom: 64px;
+    }
+    .item-tree-2{
+        display: none;
+    }
+    .item-tree-1{
+        display: block;
+    }
+    .parent-item-tree{
+        display: flex;
+        flex-direction: row;
+        gap: 32px;
+    }
+    .item-tree{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 32px;
+        padding: 32px;
+    }
+    .item-tree-1{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 32px;
+        padding: 32px;
+    }
+    .item-tree-1 img{
+        width: 56px;
+        height: 56px;
+    }
+    .item-tree h3 , .item-tree-1 h3 {
+        font-size: 24px;
+        letter-spacing: -0.5px;
+    }
+    .item-tree p , .item-tree-1 p {
+        font-size: 14px;
+        
+    }
 }
