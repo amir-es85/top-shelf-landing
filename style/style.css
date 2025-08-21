@@ -1,0 +1,387 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav-item1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    background-color: #05422C;
+    padding: 8px 24px;
+}
+
+.nav-item1-p1 {
+    color: #FFFFFFB2;
+}
+
+.nav-item1-p2 {
+    color: white;
+}
+
+.nav-item2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+
+
+.nav-item2-section1 {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 24px;
+    border: 1px solid #F4F4F4;
+
+}
+
+.img1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-item2-section2 {
+    display: block;
+}
+
+.amir {
+    display: none;
+}
+
+.img-p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.nav-item2-section2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 24px;
+    gap: 8px;
+}
+
+.nav-item2-section2 input {
+    padding: 4px 20px;
+    border-radius: 100px;
+    border: 2px solid #F4F4F4;
+
+}
+
+.nav-item2-section2 button {
+    border: none;
+    border-radius: 100%;
+}
+
+header {
+    background-image: url(../img/Frame.png);
+}
+
+.header1 {
+    padding: 0 24px;
+    margin: 0 auto;
+    padding-top: 50px;
+}
+
+.header-hed {
+    color: #F2BC1B;
+    letter-spacing: 4px;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.header1 h2 {
+    font-size: 30px;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 14px;
+}
+
+.header-p {
+    font-size: 16px;
+    color: #F4F4F4;
+    margin-bottom: 40px;
+}
+
+.header1-p2 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: white;
+    font-size: 18px;
+    letter-spacing: 0px;
+}
+
+.header1 button {
+    border-radius: 100px;
+    background-color: #17AF26;
+    color: white;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom: 16px;
+    padding-top: 16px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+
+}
+
+.one {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    padding: 64px 24px;
+    margin: 0 auto;
+    background-color: #F2F6F4;
+}
+
+.one-item {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 20px;
+}
+
+.one-item img {
+    padding: 8px;
+    background-color: white;
+    border-radius: 100px;
+}
+
+.one-item-tx {
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+.one-item-tx h4 {
+    color: #1A1E26;
+    font-size: 20px;
+}
+
+.one-item-tx p {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 150%;
+    letter-spacing: 0px;
+    color: #717378;
+}
+
+.two {
+    background-color: #01100B;
+    padding: 0px 17px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.two h2 {
+    padding-top: 120px;
+    color: white;
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 120%;
+    letter-spacing: -1.5px;
+}
+
+.two-p {
+    padding-top: 39px;
+    color: #9D9EA2;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+}
+
+.two-section1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 80px;
+}
+
+.item3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.item3-p {
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 150%;
+}
+
+.item3-p2 {
+    color: #9D9EA2;
+    font-size: 14px;
+    line-height: 150%;
+    font-weight: 400;
+}
+
+.two button {
+    padding: 16px 40px;
+    background-color: #17AF26;
+    border-radius: 100px;
+    margin-top: 75px;
+    margin-bottom: 130px;
+    font-size: 16px;
+    color: white;
+    line-height: 150%;
+    border: none;
+    outline: none;
+}
+
+@media only screen and (min-width:572px) {
+    .nav-item2-section2 {
+        display: none;
+    }
+
+    .amir {
+        display: block;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 12px 24px;
+        gap: 8px;
+    }
+
+    .amir button {
+        border: none;
+        border-radius: 100%;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    .nav-item2-section1 {
+        padding: 14px 62px;
+    }
+
+    .amir input {
+        padding-left: 24px;
+        padding-bottom: 4px;
+        padding-top: 4px;
+        padding-right: 4px;
+        border: 2px solid #F4F4F4;
+        border-radius: 100px;
+        outline: none;
+    }
+
+    .header1 {
+        padding: 115px 64px;
+    }
+
+    .header-hed {
+        font-size: 17px;
+
+    }
+
+    .header1 h2 {
+        width: 70%;
+        font-size: 63px;
+        margin-top: 16px;
+    }
+
+    .header-p {
+        letter-spacing: -0.5px;
+        font-size: 24px;
+        margin-bottom: 100px;
+    }
+
+    .header1-p2 {
+        gap: 32px;
+        font-size: 24px;
+        margin-bottom: 30px;
+    }
+
+    .header1 button {
+        padding-left: 56px;
+        padding-right: 56px;
+        font-size: 18px;
+    }
+
+    .one {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 32px;
+        padding: 80px 64px;
+    }
+
+    .one-item img {
+        width: 56px;
+        height: 56px;
+    }
+
+    .one-item-tx {
+        gap: 14px;
+    }
+
+    .one-item-tx h4 {
+        font-size: 24px;
+    }
+
+    .one-item-tx p {
+        font-size: 16px;
+    }
+
+    .two h2 {
+        padding-top: 140px;
+        padding-left: 235px;
+        padding-right: 257px;
+        font-size: 64px;
+        line-height: 110.00000000000001%;
+        letter-spacing: -4px;
+    }
+
+    .two-p {
+        font-size: 16px;
+        line-height: 150%;
+        padding-top: 60px;
+        padding-left: 314px;
+        padding-right: 336px;
+    }
+
+    .two-section1 {
+        gap: 35px;
+        padding-left: 150px;
+        padding-right: 150px;
+        margin-top: 115px;
+    }
+
+    .item3-p {
+        font-size: 24px;
+        letter-spacing: -0.5px;
+    }
+    .item3{
+        gap: 24px;
+    }
+.item3-p2{
+    font-size: 16px;
+}
+.two button{
+    padding-left: 56px;
+    padding-right: 56px;
+    margin-top: 90px;
+    margin-bottom: 130px;
+}
+}
