@@ -627,8 +627,8 @@ margin-bottom: 40px;}
     background-color: #05422C;
     display: flex;
     flex-direction: column;
-    position: absolute;
-    bottom: -130px;
+    margin-top: 109px;
+    margin-bottom: -423px
 }
 .shenaver h3{
     font-size: 32px;
@@ -961,8 +961,9 @@ footer{
 }
 .shenaver{
     padding: 64px;
-    position: absolute;
-        bottom: -232px;
+    margin-top: 120px;
+        margin-bottom: -570px;
+
 }
 .shenaver h3{
     font-size: 64px;
